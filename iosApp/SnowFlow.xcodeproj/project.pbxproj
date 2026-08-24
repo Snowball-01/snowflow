@@ -1,0 +1,104 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000001 /* SnowFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000001 /* SnowFlowApp.swift */; };
+		100000000000000000000002 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000002 /* AppModel.swift */; };
+		100000000000000000000003 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000003 /* RootView.swift */; };
+		100000000000000000000004 /* DocumentPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* DocumentPicker.swift */; };
+		100000000000000000000005 /* MediaComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* MediaComponents.swift */; };
+		100000000000000000000006 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000006 /* HomeView.swift */; };
+		100000000000000000000007 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000007 /* LibraryView.swift */; };
+		100000000000000000000008 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000008 /* SettingsView.swift */; };
+		100000000000000000000009 /* PlayerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000009 /* PlayerController.swift */; };
+		10000000000000000000000A /* AVPlayerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000A /* AVPlayerEngine.swift */; };
+		10000000000000000000000B /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000B /* PlayerView.swift */; };
+		10000000000000000000000C /* IOSPlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000C /* IOSPlayerViewModel.swift */; };
+		10000000000000000000000D /* PlayerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000D /* PlayerScreen.swift */; };
+		10000000000000000000000E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000E /* Assets.xcassets */; };
+		10000000000000000000000F /* VLCPlayerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000012 /* VLCPlayerEngine.swift */; };
+		100000000000000000000010 /* HybridPlayerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000013 /* HybridPlayerEngine.swift */; };
+		100000000000000000000011 /* MobileVLCKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000014 /* MobileVLCKit.xcframework */; };
+		100000000000000000000012 /* MobileVLCKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000014 /* MobileVLCKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		100000000000000000000013 /* IOSMediaLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000015 /* IOSMediaLibrary.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		300000000000000000000004 /* Embed Frameworks */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 10; files = (100000000000000000000012 /* MobileVLCKit.xcframework in Embed Frameworks */); name = "Embed Frameworks"; runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		200000000000000000000001 /* SnowFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnowFlowApp.swift; sourceTree = "<group>"; };
+		200000000000000000000002 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		200000000000000000000003 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		200000000000000000000004 /* DocumentPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPicker.swift; sourceTree = "<group>"; };
+		200000000000000000000005 /* MediaComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaComponents.swift; sourceTree = "<group>"; };
+		200000000000000000000006 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		200000000000000000000007 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		200000000000000000000008 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		200000000000000000000009 /* PlayerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerController.swift; sourceTree = "<group>"; };
+		20000000000000000000000A /* AVPlayerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPlayerEngine.swift; sourceTree = "<group>"; };
+		20000000000000000000000B /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		20000000000000000000000C /* IOSPlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSPlayerViewModel.swift; sourceTree = "<group>"; };
+		20000000000000000000000D /* PlayerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerScreen.swift; sourceTree = "<group>"; };
+		20000000000000000000000E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		20000000000000000000000F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		200000000000000000000010 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		200000000000000000000011 /* SnowFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnowFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000012 /* VLCPlayerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VLCPlayerEngine.swift; sourceTree = "<group>"; };
+		200000000000000000000013 /* HybridPlayerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HybridPlayerEngine.swift; sourceTree = "<group>"; };
+		200000000000000000000014 /* MobileVLCKit.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = MobileVLCKit.xcframework; sourceTree = "<group>"; };
+		200000000000000000000015 /* IOSMediaLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSMediaLibrary.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		300000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (100000000000000000000011 /* MobileVLCKit.xcframework in Frameworks */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		400000000000000000000001 = {isa = PBXGroup; children = (400000000000000000000002 /* SnowFlow */, 400000000000000000000006 /* Frameworks */, 200000000000000000000010 /* Config.xcconfig */, 400000000000000000000005 /* Products */); sourceTree = "<group>"; };
+		400000000000000000000002 /* SnowFlow */ = {isa = PBXGroup; path = SnowFlow; sourceTree = "<group>"; children = (200000000000000000000001, 200000000000000000000002, 200000000000000000000015, 200000000000000000000003, 200000000000000000000004, 400000000000000000000003 /* Views */, 400000000000000000000004 /* Playback */, 20000000000000000000000E, 20000000000000000000000F); };
+		400000000000000000000003 /* Views */ = {isa = PBXGroup; path = Views; sourceTree = "<group>"; children = (200000000000000000000005, 200000000000000000000006, 200000000000000000000007, 200000000000000000000008); };
+		400000000000000000000004 /* Playback */ = {isa = PBXGroup; path = Playback; sourceTree = "<group>"; children = (200000000000000000000009, 20000000000000000000000A, 200000000000000000000012, 200000000000000000000013, 20000000000000000000000B, 20000000000000000000000C, 20000000000000000000000D); };
+		400000000000000000000005 /* Products */ = {isa = PBXGroup; children = (200000000000000000000011 /* SnowFlow.app */); name = Products; sourceTree = "<group>"; };
+		400000000000000000000006 /* Frameworks */ = {isa = PBXGroup; children = (200000000000000000000014 /* MobileVLCKit.xcframework */); path = Frameworks; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		500000000000000000000001 /* SnowFlow */ = {isa = PBXNativeTarget; buildConfigurationList = 600000000000000000000001; buildPhases = (700000000000000000000001 /* Build Shared framework */, 300000000000000000000002 /* Sources */, 300000000000000000000001 /* Frameworks */, 300000000000000000000003 /* Resources */, 300000000000000000000004 /* Embed Frameworks */); buildRules = (); dependencies = (); name = SnowFlow; productName = SnowFlow; productReference = 200000000000000000000011 /* SnowFlow.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		500000000000000000000002 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = {500000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = 600000000000000000000002; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 400000000000000000000001; productRefGroup = 400000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (500000000000000000000001); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		300000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (10000000000000000000000E /* Assets.xcassets in Resources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		700000000000000000000001 /* Build Shared framework */ = {isa = PBXShellScriptBuildPhase; alwaysOutOfDate = 1; buildActionMask = 2147483647; files = (); inputFileListPaths = (); inputPaths = (); name = "Build Shared framework"; outputFileListPaths = (); outputPaths = (); runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "cd \"$SRCROOT/..\"\n./gradlew :shared:embedAndSignAppleFrameworkForXcode\n"; };
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		300000000000000000000002 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000000000000000000001, 100000000000000000000002, 100000000000000000000013, 100000000000000000000003, 100000000000000000000004, 100000000000000000000005, 100000000000000000000006, 100000000000000000000007, 100000000000000000000008, 100000000000000000000009, 10000000000000000000000A, 10000000000000000000000F, 100000000000000000000010, 10000000000000000000000B, 10000000000000000000000C, 10000000000000000000000D); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		800000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; baseConfigurationReference = 200000000000000000000010; buildSettings = {ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGNING_ALLOWED = YES; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = SnowFlow/Info.plist; PRODUCT_NAME = SnowFlow; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY = 1; }; name = Debug; };
+		800000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; baseConfigurationReference = 200000000000000000000010; buildSettings = {ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGNING_ALLOWED = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = SnowFlow/Info.plist; PRODUCT_NAME = SnowFlow; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_COMPILATION_MODE = wholemodule; TARGETED_DEVICE_FAMILY = 1; VALIDATE_PRODUCT = YES; }; name = Release; };
+		800000000000000000000003 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; GCC_C_LANGUAGE_STANDARD = gnu17; }; name = Debug; };
+		800000000000000000000004 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; GCC_C_LANGUAGE_STANDARD = gnu17; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		600000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (800000000000000000000001, 800000000000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		600000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (800000000000000000000003, 800000000000000000000004); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 500000000000000000000002 /* Project object */;
+}

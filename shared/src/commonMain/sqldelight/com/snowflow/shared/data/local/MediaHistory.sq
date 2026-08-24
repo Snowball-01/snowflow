@@ -1,0 +1,52 @@
+CREATE TABLE media_history (
+    id TEXT NOT NULL PRIMARY KEY,
+    title TEXT NOT NULL,
+    uri TEXT NOT NULL,
+    source_type TEXT NOT NULL,
+    duration_ms INTEGER NOT NULL,
+    last_playback_position_ms INTEGER NOT NULL,
+    thumbnail_uri TEXT,
+    created_at_epoch_ms INTEGER NOT NULL,
+    last_played_at_epoch_ms INTEGER NOT NULL,
+    completion_percentage REAL NOT NULL,
+    resolution TEXT,
+    video_codec TEXT,
+    audio_codec TEXT,
+    frame_rate REAL,
+    file_size_bytes INTEGER
+);
+
+selectAll:
+SELECT * FROM media_history
+ORDER BY last_played_at_epoch_ms DESC;
+
+selectById:
+SELECT * FROM media_history
+WHERE id = ?;
+
+upsert:
+INSERT OR REPLACE INTO media_history(
+    id,
+    title,
+    uri,
+    source_type,
+    duration_ms,
+    last_playback_position_ms,
+    thumbnail_uri,
+    created_at_epoch_ms,
+    last_played_at_epoch_ms,
+    completion_percentage,
+    resolution,
+    video_codec,
+    audio_codec,
+    frame_rate,
+    file_size_bytes
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+deleteById:
+DELETE FROM media_history
+WHERE id = ?;
+
+deleteAll:
+DELETE FROM media_history;
+

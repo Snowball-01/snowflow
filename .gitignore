@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+build/
+**/build/
+local.properties
+*.iml
+DerivedData/
+iosApp/Pods/
+iosApp/*.xcworkspace/xcuserdata/
+iosApp/*.xcodeproj/xcuserdata/
+.DS_Store
+
+
+# Vendored iOS binary framework (1.1 GB) — see README for setup
+iosApp/Frameworks/MobileVLCKit.xcframework/

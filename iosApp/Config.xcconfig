@@ -1,0 +1,12 @@
+PRODUCT_NAME = SnowFlow
+PRODUCT_BUNDLE_IDENTIFIER = com.snowflow.app
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+SWIFT_VERSION = 5.9
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic
+FRAMEWORK_SEARCH_PATHS = $(inherited) "$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)"
+OTHER_LDFLAGS = $(inherited) -framework Shared -lsqlite3
+LD_RUNPATH_SEARCH_PATHS = $(inherited) @executable_path/Frameworks
+ENABLE_USER_SCRIPT_SANDBOXING = NO
