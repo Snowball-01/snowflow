@@ -101,16 +101,24 @@ Requirements:
 
 ### MobileVLCKit framework (one-time setup)
 
-`iosApp/Frameworks/MobileVLCKit.xcframework/` is a 1.1 GB vendored binary and is intentionally not stored in git. Fetch it once before the first iOS build:
+`iosApp/Frameworks/MobileVLCKit.xcframework/` is a 1.1 GB vendored binary and is intentionally not stored in git. The iOS build fails at the link step without it. Fetch it once:
 
-1. Open the VideoLAN build index at <https://download.videolan.org/pub/cocoapods/prod/> and download the latest `MobileVLCKit-3.6.*` archive. This project was built and validated against the build reporting `LibVLC 3.0.23`.
-2. Extract it and place the framework so the path is exactly:
-
-```text
-iosApp/Frameworks/MobileVLCKit.xcframework
+```bash
+curl -O https://download.videolan.org/pub/cocoapods/prod/MobileVLCKit-3.7.3-319ed2c0-79128878.tar.xz
+tar -xf MobileVLCKit-3.7.3-319ed2c0-79128878.tar.xz
+cp -R MobileVLCKit-binary/MobileVLCKit.xcframework iosApp/Frameworks/
 ```
 
-Xcode links and embeds it from that path; the build fails at the link step if it is missing. The LGPL 2.1 license text is tracked in the repository at `iosApp/Frameworks/Licenses/MobileVLCKit-COPYING.txt`.
+This is the exact build the project was developed against — MobileVLCKit 3.7.3, reporting `LibVLC 3.0.23`. Verify with:
+
+```bash
+shasum -a 256 iosApp/Frameworks/MobileVLCKit.xcframework/ios-arm64_armv7_armv7s/MobileVLCKit.framework/MobileVLCKit
+# 86186f43ec1cf3d74bb84ae11e4eeda4a3a4aa1f1fcfd0c255ca0adc0fa954e3
+```
+
+If Xcode still reports `There is no XCFramework found` after the framework is in place, it cached the missing-file state: Product → Clean Build Folder, or delete DerivedData.
+
+The LGPL 2.1 license text is tracked in the repository at `iosApp/Frameworks/Licenses/MobileVLCKit-COPYING.txt`.
 
 Open:
 
